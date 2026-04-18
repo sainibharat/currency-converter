@@ -11,7 +11,7 @@ A premium, highly-responsive Currency Converter web application built with HTML,
 - **Skeleton Loading States**: Smooth animated shimmering loaders while fetching network data.
 
 ## 🚀 Live Demo
-*(Add your live GitHub Pages URL here once deployed!)*
+https://sainibharat.github.io/currency-converter/
 
 ## 🛠️ Installation & Setup
 Simply clone the repository or download the files and open `cc.html` in your browser. No complex build steps or package managers are required!
