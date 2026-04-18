@@ -14,10 +14,10 @@ A premium, highly-responsive Currency Converter web application built with HTML,
 https://sainibharat.github.io/currency-converter/
 
 ## 🛠️ Installation & Setup
-Simply clone the repository or download the files and open `cc.html` in your browser. No complex build steps or package managers are required!
+Simply clone the repository or download the files and open `index.html` in your browser. No complex build steps or package managers are required!
 
 ## 📂 Project Structure
-- `cc.html` - The accessible markup and structure.
+- `index.html` - The accessible markup and structure.
 - `style.css` - Custom styling handling the glassmorphism, neon glows, and theme toggling.
 - `cc.js` - The core application logic (API pulling, debouncing, formatting, DOM manipulation).
 - `flag_code.js` - A dictionary mapping currency ISO codes to country codes to pull the correct flag images.
